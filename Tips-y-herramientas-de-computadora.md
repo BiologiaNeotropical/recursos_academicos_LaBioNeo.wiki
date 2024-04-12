@@ -1,1 +1,1 @@
-- [¿Cómo instalar una máquina virtual en linux?](https://github.com/BiologiaNeotropical/recursos_academicos_LaBioNeo/wiki/Instrucciones-para-generar-una-m%C3%A1quina-virtual-en-Linux)
+- [[Instrucciones para generar una máquina virtual en Linux]]
