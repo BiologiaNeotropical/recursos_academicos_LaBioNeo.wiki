@@ -3,7 +3,7 @@ El objetivo de este documento es describir las responsabilidades compartidas y b
 
 | Rol                                  | Responsabilidades                                                                                                                                         |
 |--------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Supervisor de material de campo      | Generar inventario de material (qué hay y en qué estado)                                                                                                  |
+| Supervisor de material de laboratorio      | Generar inventario de material (qué hay y en qué estado)                                                                                                  |
 |                                      | Coordinar que los miembros del laboratorio entreguen su plan de campo del año.                                                                            |
 |                                      | Hacer lista de compra (lista de material faltante, presupuesto, ¿cotizaciones?)                                                                           |
 |                                      | Coordinar salidas de compras y supervisar la entrega de material solicitado                                                                               |
