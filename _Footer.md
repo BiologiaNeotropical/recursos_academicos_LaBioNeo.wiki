@@ -1,2 +1,1 @@
-![](https://lh3.googleusercontent.com/pw/AP1GczMEfMUgJTOhlHNH-4MKAcr4fH7GXx_56HM_PvhuBQJzyqkARXv683vqiHGEWxiOyQQdrKj2yowpP3S1yRY16njjsYrQoYAcKYrYc_z-tdzWPjeDsx82onwUJVPHzsuQm_nIAbu94w1N_Up13_NKra_u=w1243-h932-s-no-gm?authuser=0)
 [Laboratorio de biología Neotropical](https://www.biologianeotropical.com/)
