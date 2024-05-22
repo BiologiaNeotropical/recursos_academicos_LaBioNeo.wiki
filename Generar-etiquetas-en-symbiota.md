@@ -1,6 +1,3 @@
-**Tabla de contenidos**
-
-
 # ¿Cómo generar etiquetas para los ejemplares desde la plataforma de symbiota?
 
 Una vez se han añadido la información de los registros correspondientes a la salida de campo, el siguiente paso es generar las etiquetas para los ejemplares. En este momento probablemente van a ser etiquetas preeliminares porque la determinación de las especies es incompleta. Sin embargo, es importante guardar los metadatos junto con los ejemplares. 
