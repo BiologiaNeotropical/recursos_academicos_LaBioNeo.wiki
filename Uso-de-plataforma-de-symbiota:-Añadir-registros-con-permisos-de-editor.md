@@ -15,7 +15,7 @@
 Nuestra base de datos de ejemplares está hospedada en el portal de la plataforma Symbiota, Red de Herbarios Mexicanos. Para subir un nuevo registro primero tienes que iniciar sesión en el [portal](https://herbanwmex.net/portal/index.php). 
 
 <p align="center">
-<img src="https://github.com/BiologiaNeotropical/recursos_academicos_LaBioNeo/assets/60861846/eca8e2ca-402f-4a6f-8a8d-1f8262331df3" width="800"/>
+<img src="https://github.com/BiologiaNeotropical/recursos_academicos_LaBioNeo/assets/60861846/eca8e2ca-402f-4a6f-8a8d-1f8262331df3" width="1000"/>
 </p>
 
 Haz click en el lado superior derecho, en el link de "Mi Perfil". Posteriormente haz click en la pestaña de "**Manejo de Ocurrencias**" y en el link de la colección "**Encinos (Quercus: Fagaceae) de México y Centroamérica (UNAM-ENCINO)**"
@@ -30,13 +30,13 @@ Haz click en el lado superior derecho, en el link de "Mi Perfil". Posteriormente
 Las opciones que te deben de aparecer son las siguientes, selecciona "**Agregar nuevo registro**"
 
 <p align="center">
-<img src="https://github.com/BiologiaNeotropical/recursos_academicos_LaBioNeo/assets/60861846/adef51ef-9504-4286-95ca-0c745f5b0e45" width="800"/>
+<img src="https://github.com/BiologiaNeotropical/recursos_academicos_LaBioNeo/assets/60861846/adef51ef-9504-4286-95ca-0c745f5b0e45" width="1000"/>
 </p>
 
 Te va a llevar al formulario del registro, hay que llenar la información lo más completa posible.
 
 <p align="center">
-<img src="https://github.com/BiologiaNeotropical/recursos_academicos_LaBioNeo/assets/60861846/1bf6fa57-bdb1-46a7-9c59-a97161bda11d" width="800"/>
+<img src="https://github.com/BiologiaNeotropical/recursos_academicos_LaBioNeo/assets/60861846/1bf6fa57-bdb1-46a7-9c59-a97161bda11d" width="1000"/>
 </p>
 
 # Consideraciones importantes
@@ -50,7 +50,7 @@ _Información del colector_
 2. El colector corresponde al equipo de colecta "Equipo: Encinos de México y Centroamérica" y el número de colecta debe ser el mismo para todos los ejemplares que provengan del mismo individuo (id_individuo). Esto es para que sean reconocidos como duplicados y no se infle el número de colectas (considera como duplicados aquellos registros que tienen el mismo colector, número de colecta y la misma fecha). Posteriormente esto se podrá revisar en la pestaña de duplicados en el registro del ejemplar.
 
 <p align="center">
-<img src="https://github.com/BiologiaNeotropical/recursos_academicos_LaBioNeo/assets/60861846/62cdeb14-a5d2-4194-8dfd-31c2e6b30fa3" width="800"/>
+<img src="https://github.com/BiologiaNeotropical/recursos_academicos_LaBioNeo/assets/60861846/62cdeb14-a5d2-4194-8dfd-31c2e6b30fa3" width="1000"/>
 </p>
 
 * **Nota adicional**: Los nombres completos de los colectores deben estar escritos en la celda de Associated Collectors
@@ -90,7 +90,7 @@ _Misc_
 * Si se están llenando registros de la misma localidad/fecha/colectores se pueden guardar los datos previamente llenados utilizando la opción de "Ir a Nuevo Registro y Conservar Información de Localidad"
 
 <p align="center">
-<img src="https://github.com/BiologiaNeotropical/recursos_academicos_LaBioNeo/assets/60861846/39a9dbfc-20c3-48da-ab77-87381262ed20" width="800"/>
+<img src="https://github.com/BiologiaNeotropical/recursos_academicos_LaBioNeo/assets/60861846/39a9dbfc-20c3-48da-ab77-87381262ed20" width="1000"/>
 </p>
 
 
@@ -101,19 +101,19 @@ Una vez añadido el registro se pueden subir las imágenes de campo y del ejempl
 Primero, hay que regresar a la página de manejo de ocurrencias y hacer click en la opción de editar registros. 
 
 <p align="center">
-<img src="https://github.com/BiologiaNeotropical/recursos_academicos_LaBioNeo/assets/60861846/49c98cc1-85e4-4f6d-aa6f-204f134cbdb7" width="800"/>
+<img src="https://github.com/BiologiaNeotropical/recursos_academicos_LaBioNeo/assets/60861846/49c98cc1-85e4-4f6d-aa6f-204f134cbdb7" width="1000"/>
 </p>
 
 Después, hacer click en el registro que se va a editar. Aquí se puede modificar la información del registro.
 
 <p align="center">
-<img src="https://github.com/BiologiaNeotropical/recursos_academicos_LaBioNeo/assets/60861846/9fe09723-5884-4ae6-852c-578a880b356b" width="800"/>
+<img src="https://github.com/BiologiaNeotropical/recursos_academicos_LaBioNeo/assets/60861846/9fe09723-5884-4ae6-852c-578a880b356b" width="1000"/>
 </p>
 
 Para subir imágenes ir a la pestaña de imágenes, seleccionar el archivo que se quiere subir. Palomear y llenar los campos adecuados
 
 <p align="center">
-<img src="https://github.com/BiologiaNeotropical/recursos_academicos_LaBioNeo/assets/60861846/83966ec7-b511-4cbb-b6f9-fd10d73d613b" width="800"/>
+<img src="https://github.com/BiologiaNeotropical/recursos_academicos_LaBioNeo/assets/60861846/83966ec7-b511-4cbb-b6f9-fd10d73d613b" width="1000"/>
 </p>
 
 <p align="center">
@@ -124,7 +124,7 @@ Para subir imágenes ir a la pestaña de imágenes, seleccionar el archivo que s
 Se deben incluir las imágenes del ejemplar por los dos lados y las imágenes tomadas en campo. 
 
 <p align="center">
-<img src="https://github.com/BiologiaNeotropical/recursos_academicos_LaBioNeo/assets/60861846/7d910d7a-321f-4093-a6d1-a899d26b4d49" width="800"/>
+<img src="https://github.com/BiologiaNeotropical/recursos_academicos_LaBioNeo/assets/60861846/7d910d7a-321f-4093-a6d1-a899d26b4d49" width="1000"/>
 </p>
 
 
