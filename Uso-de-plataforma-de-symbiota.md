@@ -2,7 +2,7 @@
 **Tabla de contenidos**
 
 - [Uso con permisos de editor](#uso-con-permisos-de-editor)
-  * [Consideraciones importantes](#consideraciones)
+  * [Consideraciones importantes](#consideraciones-importantes)
   * [Tips: múltiples registros similares](##tips)
   * [Editar y subir imágenes](##editar-y-subir-im-genes)
 
@@ -39,7 +39,7 @@ Te va a llevar al formulario del registro, hay que llenar la información lo má
 <img src="https://github.com/BiologiaNeotropical/recursos_academicos_LaBioNeo/assets/60861846/1bf6fa57-bdb1-46a7-9c59-a97161bda11d" width="800"/>
 </p>
 
-## [Consideraciones importantes](#consideraciones)
+# [Consideraciones importantes](#consideraciones-importantes)
 
 _Información del colector_
 
@@ -85,7 +85,7 @@ _Misc_
 
     c. Associated taxa: Notas sobre especies asociadas observadas en campo
 
-## Tips:
+# Tips
 
 * Si se están llenando registros de la misma localidad/fecha/colectores se pueden guardar los datos previamente llenados utilizando la opción de "Ir a Nuevo Registro y Conservar Información de Localidad"
 
@@ -94,7 +94,7 @@ _Misc_
 </p>
 
 
-## Editar y subir imágenes
+# Editar y subir imágenes
 
 Una vez añadido el registro se pueden subir las imágenes de campo y del ejemplar. 
 
