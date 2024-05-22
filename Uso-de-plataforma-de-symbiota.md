@@ -1,3 +1,5 @@
+
+
 # Uso con permisos de editor 
 
 Nuestra base de datos de ejemplares está hospedada en el portal de la plataforma Symbiota, Red de Herbarios Mexicanos. Para subir un nuevo registro primero tienes que iniciar sesión en el [portal](https://herbanwmex.net/portal/index.php). 
