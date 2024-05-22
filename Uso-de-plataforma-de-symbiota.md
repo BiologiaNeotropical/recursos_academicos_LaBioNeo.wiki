@@ -2,9 +2,9 @@
 **Tabla de contenidos**
 
 - [Uso con permisos de editor](#uso-con-permisos-de-editor)
-  * [Consideraciones importantes](#consideraciones-importantes-)
-  * [Tips: múltiples registros similares](#tips-)
-  * [Editar y subir imágenes](#editar-y-subir-im-genes)
+  * [Consideraciones importantes](#consideraciones)
+  * [Tips: múltiples registros similares](##tips)
+  * [Editar y subir imágenes](##editar-y-subir-im-genes)
 
 
 ***
@@ -39,7 +39,7 @@ Te va a llevar al formulario del registro, hay que llenar la información lo má
 <img src="https://github.com/BiologiaNeotropical/recursos_academicos_LaBioNeo/assets/60861846/1bf6fa57-bdb1-46a7-9c59-a97161bda11d" width="800"/>
 </p>
 
-## Consideraciones importantes:
+## [Consideraciones importantes](#consideraciones)
 
 _Información del colector_
 
