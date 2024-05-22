@@ -3,8 +3,8 @@
 
 - [Uso con permisos de editor](#uso-con-permisos-de-editor)
   * [Consideraciones importantes](#consideraciones-importantes)
-  * [Tips: múltiples registros similares](##tips)
-  * [Editar y subir imágenes](##editar-y-subir-im-genes)
+  * [Tips: múltiples registros similares](#tips)
+  * [Editar y subir imágenes](#editar-y-subir-im-genes)
 
 
 ***
