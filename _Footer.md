@@ -1,1 +1,1 @@
-[Laboratorio de biología Neotropical](https://www.biologianeotropical.com/)
+Página web del [Laboratorio de biología Neotropical](https://www.biologianeotropical.com/)
