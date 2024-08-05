@@ -6,6 +6,7 @@
 4. [[Seguros médicos]]
 5. [[Comprobantes de gastos]]
 6. [[Almacenamiento de datos]]
+7. [[Reglas de salida de campo]]
 
 
 ## Recursos
