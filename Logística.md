@@ -17,6 +17,8 @@
 
 ### Permisos de colecta
 
+### Reglas durante la salida de campo
+
 - Permisos de colecta en México 
 - Permisos de colecta en Honduras
 
