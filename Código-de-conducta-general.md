@@ -1,5 +1,3 @@
-# Código de Conducta del Laboratorio de Investigación
-
 Las personas que conformamos el Laboratorio de Biología Neotropical nos comprometemos a crear un entorno inclusivo, seguro y colaborativo, donde se fomente el aprendizaje, la iniciativa y la mejora continua. Este código de conducta es una guía para asegurar que todos los miembros del laboratorio, tanto estudiantes de licenciatura como de posgrado, tengan una experiencia enriquecedora, respetuosa y productiva.
 
 ## Principios Fundamentales:
