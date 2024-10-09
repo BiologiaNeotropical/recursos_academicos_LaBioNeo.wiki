@@ -15,6 +15,7 @@ Al menos 8 días hábiles antes de la salida hay que entregar con Amaranta o con
 
 2. Copia del depósito con la cantidad exacta (puede ser superior, pero no hay forma de recuperar el monto excedente). Hay que revisar el monto vigente para actividades nacionales o internacionales por persona, por día.
 * El depósito se debe hacer a la siguiente cuenta SANTANDER 014180655015703365
+* Revisar con cuidado los montos vigentes en la circular de la DGPU correspondiente al periodo actual. En esta [página del sisal](https://sites.google.com/ciencias.unam.mx/docenciaumdisisal/gesti%C3%B3n-de-seguros-dgpu) parece que lo actualizan constantemente, si no se puede buscar como circular de Seguro de Accidentes de Prácticas de Campo. 
 
 3. Identificaciones (o copia por ambos lados) de las personas aseguradas. Estas identificaciones no se entregan pero se revisa que la firma del seguro y de la identificación coincidan. 
 
