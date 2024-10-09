@@ -8,10 +8,11 @@ Al menos 8 días hábiles antes de la salida hay que entregar con Amaranta o con
 * Número de integrantes para los que se va a emitir el seguro 
 * Destino general, tipo de transporte y actividades por desarrollar
 * Toda persona que no sea parte del alumnado (personas inscritas y vigentes como tal en la UNAM) se registrará como "estudiante"
-* Solo se pueden tramitar los seguros que corresponden al mes en curso, o bien aquellos que inicien en la primera semana del mes inmediato siguiente.
 * Datos de la persona asegurada (nombre, fecha de nacimiento, No. cuenta, No. IMSS, Domicilio)
 * Datos de los beneficiarios de la persona asegurada (Teléfono, nombre, parentesco y porcentaje que se quiere destinar a ese beneficiario)
 * Las firmas de todos los asegurados con pluma 
+* Nota: Solo se pueden tramitar los seguros que corresponden al mes en curso, o bien aquellos que inicien en la primera semana del mes inmediato siguiente.
+
 
 2. Copia del depósito con la cantidad exacta (puede ser superior, pero no hay forma de recuperar el monto excedente). Hay que revisar el monto vigente para actividades nacionales o internacionales por persona, por día.
 * El depósito se debe hacer a la siguiente cuenta SANTANDER 014180655015703365
