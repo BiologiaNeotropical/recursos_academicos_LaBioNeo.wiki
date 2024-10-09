@@ -1,6 +1,6 @@
 En cada salida de campo se tramita un seguro de accidentes para cada integrante. El seguro cubre en casos de muerte, pérdidas de partes del cuerpo, reembolso de gastos médicos por accidente y repatriación de cuerpo en el extranjero. Para solicitarlo, al menos 8 días hábiles antes de la salida, hay que entregar con Amaranta o con Janette (en la oficina de gobierno) los siguientes requisitos:
 
-1. El [**formato de seguros de campo**](https://docs.google.com/spreadsheets/d/1ZI2H1LzxA5KKAJLXn3zu_23k_lxDgY4p/edit?usp=sharing&ouid=110227106175373470000&rtpof=true&sd=true) (hay que revisar que el link de este documento esté actualizado). Revisa que la siguiente información esté presente en el formato:
+1. El [**formato de seguros de campo**](https://docs.google.com/spreadsheets/d/1ZI2H1LzxA5KKAJLXn3zu_23k_lxDgY4p/edit?usp=sharing&ouid=110227106175373470000&rtpof=true&sd=true) (hay que revisar que el link de este documento esté actualizado). Revisa que todo el formato te quepa en la hoja impresa y que la siguiente información esté presente:
 * Fechas de inicio y término de la salida
 * Número de días naturales que dura la salida de campo
 * Número de integrantes para los que se va a emitir el seguro 
