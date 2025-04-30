@@ -20,7 +20,14 @@ Ejemplo de correo:
 > Saludos, 
 
 
-Una vez aceptados los cambios hay que mandar la versión final y el formato de aprobación del comité tutor para que lo firmen todos los miembros.
-- Si te estás graduando fuera del tiempo permitido por el posgrado hay que solicitar una prorroga (esta prórroga limita el momento en el que te puedes graduar así que asegurate de tener las cosas listas)
-- Adicionalmente el tutor tiene que firmar la solicitud de jurado.
+Una vez aceptados los cambios hay que mandar la versión final y el [formato de aprobación del comité tutor](https://docs.google.com/document/d/1CUcnSY174ZEN9E-pV0zYV9i5GU4lebGr/edit?usp=sharing&ouid=110227106175373470000&rtpof=true&sd=true) para que lo firmen todos los miembros.
+- Si te estás graduando fuera del tiempo permitido por el posgrado hay que solicitar una [prorroga](https://docs.google.com/document/d/1EKExW4TmJdyy-opwt8xUQqsmvpb_JMSC/edit?usp=drive_link&ouid=110227106175373470000&rtpof=true&sd=true) (esta prórroga limita el momento en el que te puedes graduar así que asegurate de tener las cosas listas)
+
+Adicionalmente el tutor tiene que firmar la [solicitud de jurado](https://docs.google.com/document/d/1lx1EW8CX4pC5bMBPHqlwuKw5xGwjBcnD/edit?usp=sharing&ouid=110227106175373470000&rtpof=true&sd=true).
+
+## Solicitud de jurado 
+
+## Revisión del jurado
+
+## Documentos 
 
