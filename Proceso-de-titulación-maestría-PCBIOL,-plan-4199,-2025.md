@@ -23,9 +23,18 @@ Ejemplo de correo:
 Una vez aceptados los cambios hay que mandar la versión final y el [formato de aprobación del comité tutor](https://docs.google.com/document/d/1CUcnSY174ZEN9E-pV0zYV9i5GU4lebGr/edit?usp=sharing&ouid=110227106175373470000&rtpof=true&sd=true) para que lo firmen todos los miembros.
 - Si te estás graduando fuera del tiempo permitido por el posgrado hay que solicitar una [prorroga](https://docs.google.com/document/d/1EKExW4TmJdyy-opwt8xUQqsmvpb_JMSC/edit?usp=drive_link&ouid=110227106175373470000&rtpof=true&sd=true) (esta prórroga limita el momento en el que te puedes graduar así que asegurate de tener las cosas listas)
 
-Adicionalmente el tutor tiene que firmar la [solicitud de jurado](https://docs.google.com/document/d/1lx1EW8CX4pC5bMBPHqlwuKw5xGwjBcnD/edit?usp=sharing&ouid=110227106175373470000&rtpof=true&sd=true).
+
+## Plagio
+
+La tesis tiene que ser sometida a un proceso de búsqueda de similitudes y texto generado con IA. Esto se puede realizar en la Unidad de Posgrado con la herramienta iThenticate (con una cita) o en línea con la herramienta Compilatio que está disponible a todos los docentes de la UNAM. 
+
+En el portal de Compilatio la tesis se compara con fuentes de su propia base de datos y con fuentes externas. Si el análisis se realiza desde múltiples cuentas y está disponible en la biblioteca de referencias entonces va a identificarla como 100% similar al mismo texto. Es decir hay que mantener sólo una versión en la biblioteca de referencias.
+
+Si el análisis ha salido de manera satisfactoria, el tutor tiene que firmar una [carta aval](https://docs.google.com/document/d/1d2azi9BjFQSu9Z02dnktwqCmPWmqF249/edit?usp=drive_link&ouid=110227106175373470000&rtpof=true&sd=true) en la que declara que conoce el texto y está de acuerdo con que se continue el proceso. 
 
 ## Solicitud de jurado 
+
+Adicionalmente el tutor tiene que firmar la [solicitud de jurado](https://docs.google.com/document/d/1lx1EW8CX4pC5bMBPHqlwuKw5xGwjBcnD/edit?usp=sharing&ouid=110227106175373470000&rtpof=true&sd=true).
 
 ## Revisión del jurado
 
