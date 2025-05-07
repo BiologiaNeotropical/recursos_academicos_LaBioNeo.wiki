@@ -26,7 +26,7 @@ Una vez aceptados los cambios hay que mandar la versión final y el [formato de 
 
 ## Plagio
 
-La tesis tiene que ser sometida a un proceso de búsqueda de similitudes y texto generado con IA. Esto se puede realizar en la Unidad de Posgrado con la herramienta iThenticate (con una cita) o en línea con la herramienta Compilatio que está disponible a todos los docentes de la UNAM. 
+La tesis tiene que ser sometida a un proceso de búsqueda de similitudes y texto generado con IA. Esto se puede realizar en la Unidad de Posgrado con la herramienta iThenticate (con una cita) o en línea con la herramienta [Compilatio](https://app.compilatio.net/app/folder) que está disponible a todos los docentes de la UNAM. 
 
 En el portal de Compilatio la tesis se compara con fuentes de su propia base de datos y con fuentes externas. Si el análisis se realiza desde múltiples cuentas y está disponible en la biblioteca de referencias entonces va a identificarla como 100% similar al mismo texto. Es decir hay que mantener sólo una versión en la biblioteca de referencias.
 
