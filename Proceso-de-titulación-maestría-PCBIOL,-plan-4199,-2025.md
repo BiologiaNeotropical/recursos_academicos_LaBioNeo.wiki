@@ -55,5 +55,23 @@ Nota: La carta de solicitud de jurado debe contener los nombres completos de los
 
 ## Revisión del jurado
 
+Una vez que el Comité Académico aprueba el jurado emiten un oficio. Ese oficio, junto con el manuscrito de la tesis tiene que ser enviado a los jurados para que la revisen. El oficio menciona que los jurados tienen 30 días hábiles para revisar la tesis y mandar las correcciones. Se sugiere mandar un correo con una fecha límite tentativa, por ejemplo: 
+
+> Estimadas doctoras y estimados doctores,
+
+> Espero que se encuentren bien y que estén teniendo un excelente cierre de semestre. Les agradezco mucho su disposición para formar parte del jurado de mi tesis de maestría.
+
+> Les escribo para compartirles el oficio de asignación de jurado emitido por el Comité Académico del Posgrado, así como el manuscrito de mi tesis. Con base en el plazo establecido por el Comité y considerando el periodo de vacaciones administrativas, quisiera proponer el XX de XX de XXX como fecha límite para recibir sus observaciones. Esto me permitirá realizar las correcciones necesarias y llevar a cabo los trámites de titulación a principios del siguiente semestre.
+
+> Agradezco de antemano el tiempo que dedicarán a la lectura del manuscrito y estoy segura de que sus aportaciones serán muy valiosas para mejorar la calidad de mi trabajo.
+
+> Quedo atenta a cualquier comentario o ajuste.
+
+> Agradezco mucho su tiempo y apoyo.
+
+> Saludos,
+
+> XX
+
 ## Documentos 
 
