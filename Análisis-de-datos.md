@@ -4,5 +4,7 @@
 
 [[Servidores del laboratorio]]
 
+[[Habilidades bioinformaticas básicas]]
+
 
 ## Recursos
