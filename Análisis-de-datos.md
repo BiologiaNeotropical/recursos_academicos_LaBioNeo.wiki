@@ -8,3 +8,7 @@
 
 
 ## Recursos
+
+[[Recursos de genética de poblaciones]]
+
+[[Recursos de filogeografía]]
