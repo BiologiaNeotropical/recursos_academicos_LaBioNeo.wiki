@@ -4,7 +4,7 @@
 
 [[Servidores del laboratorio]]
 
-[[Habilidades bioinformaticas básicas]]
+[[Habilidades bioinformaticas básicas: filogeografía]]
 
 
 ## Recursos
