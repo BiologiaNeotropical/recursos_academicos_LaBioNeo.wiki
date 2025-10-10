@@ -73,5 +73,19 @@ Una vez que el Comité Académico aprueba el jurado emiten un oficio. Ese oficio
 
 > XX
 
-## Documentos 
+## Votos
+
+Después de atender los comentarios y correcciones sugeridos por los sinodales se manda el [formato del voto aprovatorio](https://docs.google.com/document/d/1fjssx9kIH93syB64CdI3qDW6QqDx0Wre/edit?usp=sharing&ouid=110227106175373470000&rtpof=true&sd=true) junto con la versión corregida de la tesis. Los sinodales tienen que regresar el voto firmado con el membrete de su institución de adscripción.
+
+## Oficio de empaste y autorización final 
+
+Una vez aprobado por tu tutor deberás mandar la tesis, junto con los votos aprobados y firmados, al auxiliar de la institución. Ellos te regresarán:
+- el [formato de integridad académica (que hay que firmar por duplicado con tinta azul y además en digital)](https://drive.google.com/file/d/1Xiw_KrRz-z3dfO0aeDBv-9lOCdMYmRzK/view?usp=sharing)
+- el [formato de aprobación final de la tesis (que debe firmar el estudiante y el tutor)](https://docs.google.com/document/d/11SkVb83tGb4Nz3Ynqia0qu_L5d_5hUbd/edit?usp=sharing&ouid=110227106175373470000&rtpof=true&sd=true)
+- el [formato de registro de información para firmas electrónicas (que tienes que compartir con tus sinodales para que puedan registrar sus datos)](https://docs.google.com/document/d/1vFEq8Oo8SQtCLFerlb0XzMYcMq8nHDgv/edit?usp=sharing&ouid=110227106175373470000&rtpof=true&sd=true)
+- el formato de solicitud de graduación (que debe firmar el estudiante)
+
+Los lineamientos de empaste y las instrucciones posteriores se encuentran en el siguiente [documento](https://drive.google.com/file/d/1PpcPyTU4mYmHhaWVAsWz0PtQXe6MpHvP/view?usp=sharing)
+
+
 
