@@ -7,7 +7,7 @@ Las personas que pertenezcan al laboratorio pueden trabajar sus análisis en el 
 ## Pasos para conectarse
 
 1. Revisar que la conexión al wifi de la laptop que estoy usando es la de ENES Docentes
-2. Abrir el navegador de su preferencia, escribir `10.200.1.95:8787` en la barra de búsqueda y dar enter 
+2. Abrir el navegador de su preferencia, escribir `10.100.58.194:8787` en la barra de búsqueda y dar enter 
 
 ![Escribir ip del servidor y el puerto en el que corre el Rstudio server](https://github.com/BiologiaNeotropical/recursos_academicos_LaBioNeo/assets/60861846/10ccff04-1cdd-4ae4-9e7f-d895dbadab20)
 
